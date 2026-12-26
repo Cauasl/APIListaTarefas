@@ -2,5 +2,7 @@ package br.com.apilistatarefas.DTO;
 
 //import java.util.Optional;
 
-public record TarefaDTO(String titulo, String descricao) {
+import jakarta.validation.constraints.NotBlank;
+
+public record TarefaDTO(@NotBlank String titulo, String descricao) {
 }
