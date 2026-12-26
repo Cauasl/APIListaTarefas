@@ -4,6 +4,7 @@ import br.com.apilistatarefas.DTO.TarefaDTO;
 import br.com.apilistatarefas.DTO.TarefaDTOCompleta;
 import br.com.apilistatarefas.database.model.TarefaModel;
 import br.com.apilistatarefas.service.TarefaService;
+import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.DeleteMapping;
@@ -40,7 +41,7 @@ public class ListaTarefaController {
 
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
-    public TarefaModel criarTarefa(@RequestBody TarefaDTO dto) {
+    public TarefaModel criarTarefa(@Valid @RequestBody TarefaDTO dto) {
         return serviceTarefa.criarTarefa(dto);
     }
 
