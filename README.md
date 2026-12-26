@@ -8,6 +8,9 @@ O projeto consiste em uma API para gerenciamento de tarefas, permitindo realizar
 
 - **Java 21** – Linguagem utilizada no desenvolvimento.
 - **Spring Boot** – Framework utilizado para construção da API REST.
+- **Spring Data JPA** — integração e operações com o banco de dados;
+- **PostgreSQL** — armazenamento persistente das tarefas;
+- **Hibernate** — mapeamento objeto-relacional utilizado pelo JPA;
 - **Maven** – Gerenciamento de dependências e execução do projeto.
 - **Springdoc OpenAPI** – Documentação e visualização dos endpoints.
 - **Lombok** – Redução de código repetitivo.
