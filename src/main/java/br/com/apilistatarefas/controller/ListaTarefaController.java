@@ -49,7 +49,7 @@ public class ListaTarefaController {
     @ResponseStatus(HttpStatus.OK)
     public TarefaModel atualizarTarefa(
             @PathVariable int id,
-            @RequestBody TarefaDTO dto) {
+            @Valid @RequestBody TarefaDTO dto) {
         return serviceTarefa.atualizarTarefa(id, dto);
     }
 
